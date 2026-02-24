@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://d18j470p8b75n"]
+
+[ext_resource type="Material" uid="uid://d2rdhjfdlw6x5" path="res://prefab/materials/ballon2.tres" id="1_espob"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_si7u7"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_hb3ea"]
+material = ExtResource("1_espob")
+
+[node name="StaticBody3D" type="StaticBody3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_si7u7")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_hb3ea")

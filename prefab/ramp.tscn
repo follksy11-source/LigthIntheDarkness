@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3 uid="uid://mgaua0hgyq0v"]
+
+[ext_resource type="Texture2D" uid="uid://dc3vv3fd0u08h" path="res://assets/kenney_prototype-textures/PNG/Green/texture_09.png" id="1_f7edf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m1k2i"]
+size = Vector3(1, 0.25, 4)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l0qm4"]
+albedo_texture = ExtResource("1_f7edf")
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_m1k2i"]
+material = SubResource("StandardMaterial3D_l0qm4")
+size = Vector3(1, 0.285, 3.99)
+
+[node name="ramp" type="StaticBody3D"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_m1k2i")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_m1k2i")
+skeleton = NodePath("../CollisionShape3D")

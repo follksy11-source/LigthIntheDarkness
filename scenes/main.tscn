@@ -1,0 +1,128 @@
+[gd_scene load_steps=8 format=3 uid="uid://ddx00wafhayv1"]
+
+[ext_resource type="PackedScene" uid="uid://cpp8u3m66pbuj" path="res://player/player.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://cgdsmyyqux0ib" path="res://prefab/bollon.tscn" id="2_0wfyh"]
+[ext_resource type="Script" uid="uid://bf88e6248ke1p" path="res://player/cam_folow.gd" id="2_sugp2"]
+[ext_resource type="PackedScene" uid="uid://mgaua0hgyq0v" path="res://prefab/ramp.tscn" id="4_jyhfs"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_o5qli"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_0wfyh"]
+sky_material = SubResource("ProceduralSkyMaterial_o5qli")
+
+[sub_resource type="Environment" id="Environment_sugp2"]
+background_mode = 2
+sky = SubResource("Sky_0wfyh")
+tonemap_mode = 2
+glow_enabled = true
+
+[node name="main" type="Node3D"]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.5580356, -0.66137725, -0.5011752, 0.2071836, -0.6958769, 0.68762666, -0.80353683, 0.2798848, 0.5253505, 0, 0, 0)
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_sugp2")
+
+[node name="player" parent="." instance=ExtResource("1_o5qli")]
+
+[node name="Camera3D" type="Camera3D" parent="." node_paths=PackedStringArray("player")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -5, 0, 0)
+script = ExtResource("2_sugp2")
+player = NodePath("../player")
+
+[node name="StaticBody3D" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, -2.3913045, -2.4149802)
+
+[node name="StaticBody3D2" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, -2.3913045, -1.0471041)
+
+[node name="StaticBody3D3" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, -2.3913045, 0.54319096)
+
+[node name="StaticBody3D4" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, -2.3913045, 1.911067)
+
+[node name="StaticBody3D5" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, -2.3913045, 3.2893257)
+
+[node name="StaticBody3D6" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, -2.3913045, 4.657202)
+
+[node name="StaticBody3D7" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, 1.8398962, -2.9373448)
+
+[node name="StaticBody3D8" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, 1.8398962, -1.5694687)
+
+[node name="StaticBody3D9" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, 1.8398962, 0.02082634)
+
+[node name="StaticBody3D10" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, 1.8398962, 1.3887024)
+
+[node name="StaticBody3D11" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, 1.4928913, 2.766961)
+
+[node name="StaticBody3D12" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, 1.8398962, 4.134837)
+
+[node name="StaticBody3D15" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, -1.2807653, 6.0761065)
+
+[node name="StaticBody3D16" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, 2.6676524, 5.553742)
+
+[node name="StaticBody3D13" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, -0.7778399, 7.5653524)
+
+[node name="StaticBody3D14" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, 3.4533608, 7.042988)
+
+[node name="StaticBody3D17" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16439033, -2.610658, 13.245984)
+
+[node name="StaticBody3D19" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16439033, -2.5741456, 11.777497)
+
+[node name="StaticBody3D18" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16439033, 3.3025005, 10.963731)
+
+[node name="StaticBody3D20" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16439033, 2.273191, 12.384155)
+
+[node name="StaticBody3D21" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, 3.4778743, -3.4016995)
+
+[node name="StaticBody3D22" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, 4.869713, -2.9674084)
+
+[node name="StaticBody3D23" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, 6.113079, 0.02082634)
+
+[node name="StaticBody3D24" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, 4.995885, 1.3887024)
+
+[node name="StaticBody3D25" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, 4.64073, 2.766961)
+
+[node name="StaticBody3D26" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, 4.995885, 4.134837)
+
+[node name="StaticBody3D27" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, 6.1064243, 5.553742)
+
+[node name="StaticBody3D28" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16575503, 6.6093493, 7.042988)
+
+[node name="StaticBody3D29" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16439033, 6.4584894, 10.963731)
+
+[node name="StaticBody3D30" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16439033, 5.4291797, 12.384155)
+
+[node name="ramp" parent="." instance=ExtResource("4_jyhfs")]
+transform = Transform3D(1, 0, 0, 0, 0.8562851, -0.51650345, 0, 0.51650345, 0.8562851, -0.189448, -1.0673084, 9.874759)
